@@ -1,4 +1,19 @@
 {
   "version": 1,
-  "messages": []
+  "messages": [
+    {
+      "id": "2026-12-v1-0-1",
+      "date": "2026-12-11",
+      "kind": "news",
+      "title": "Three plans: Pro, Plus and Unlimited",
+      "body": "Pro now holds up to 300 customers, Plus up to 750 and adds team members and Xero and QuickBooks files, and Unlimited has no limit. The free plan is unchanged. When you reach your limit, Settings > Your plan lets you move up in a tap. Nothing you have is ever locked or deleted."
+    },
+    {
+      "id": "2026-12-v1-0-3",
+      "date": "2026-12-14",
+      "kind": "news",
+      "title": "Up-to-date mileage rates and official sources",
+      "body": "The UK mileage rate is now HMRC's 55p a mile for the first 10,000 miles (25p after), and Australia is 91c a kilometre. Wherever the app suggests a tax or mileage rate it now links to the official source, and says Round Planner is not a government service. Rates are only starting points: you can change them in Settings."
+    }
+  ]
 }
