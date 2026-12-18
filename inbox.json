@@ -14,6 +14,13 @@
       "kind": "news",
       "title": "Up-to-date mileage rates and official sources",
       "body": "The UK mileage rate is now HMRC's 55p a mile for the first 10,000 miles (25p after), and Australia is 91c a kilometre. Wherever the app suggests a tax or mileage rate it now links to the official source, and says Round Planner is not a government service. Rates are only starting points: you can change them in Settings."
+    },
+    {
+      "id": "2026-12-v1-0-4",
+      "date": "2026-12-17",
+      "kind": "news",
+      "title": "Monthly on the 3rd Wednesday, or the last Friday",
+      "body": "A job that repeats every month can now fall on a set weekday instead of the same date: the 1st to 4th or last Monday, Tuesday and so on, or the last day of the month. Choose \"A set weekday\" under the monthly repeat."
     }
   ]
 }
