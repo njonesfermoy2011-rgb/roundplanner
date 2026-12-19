@@ -21,6 +21,20 @@
       "kind": "news",
       "title": "Monthly on the 3rd Wednesday, or the last Friday",
       "body": "A job that repeats every month can now fall on a set weekday instead of the same date: the 1st to 4th or last Monday, Tuesday and so on, or the last day of the month. Choose \"A set weekday\" under the monthly repeat."
+    },
+    {
+      "id": "2026-12-v1-0-5",
+      "date": "2026-12-18",
+      "kind": "news",
+      "title": "Future weeks fill in by themselves",
+      "body": "The week strip now counts repeating visits in the weeks ahead, with their prices, without you ticking anything first. Weekly jobs can also stay on a chosen day: every 6 weeks on a Monday, say."
+    },
+    {
+      "id": "2026-12-v1-0-6",
+      "date": "2026-12-19",
+      "kind": "news",
+      "title": "Ticked jobs stay put, and preview invoices first",
+      "body": "When you tick a job it now stays where it was, marked as done, and you can tap the tick again to undo it. Invoices now have a Preview invoice button that shows the invoice exactly as it will look, with Issue invoice underneath, so you can check it before it is issued."
     }
   ]
 }
