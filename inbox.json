@@ -35,6 +35,13 @@
       "kind": "news",
       "title": "Ticked jobs stay put, and preview invoices first",
       "body": "When you tick a job it now stays where it was, marked as done, and you can tap the tick again to undo it. Invoices now have a Preview invoice button that shows the invoice exactly as it will look, with Issue invoice underneath, so you can check it before it is issued."
+    },
+    {
+      "id": "2026-12-v1-0-7",
+      "date": "2026-12-21",
+      "kind": "news",
+      "title": "Ticks stay put on any day, and new customers open straight away",
+      "body": "Ticking a job on a day ahead of today now keeps it on that day, crossed out, instead of making it disappear. Tap the tick again to undo it. When you save a new customer you now go straight into their profile, ready to add the site and the job."
     }
   ]
 }
