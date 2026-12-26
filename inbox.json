@@ -49,6 +49,20 @@
       "kind": "news",
       "title": "Invoice someone who is not in your customers list",
       "body": "When you start an invoice, choose Not in customers list at the top, type a name and an address if you like, and carry on. It is perfect for one-off jobs: the invoice has their name on it, but they are not added to your customers or counted against your plan."
+    },
+    {
+      "id": "2026-12-v1-0-9",
+      "date": "2026-12-22",
+      "kind": "news",
+      "title": "A quick rating, only once in a while",
+      "body": "After you have been using Round Planner for a few days and ticked off a handful of jobs, Google may ask if you would like to rate the app. It asks at most once every couple of months, never straight after something goes wrong, and a rating helps other window cleaners find the app. Nothing about your business is shared."
+    },
+    {
+      "id": "2026-12-v1-0-11",
+      "date": "2026-12-26",
+      "kind": "news",
+      "title": "Booked in, and a currency list",
+      "body": "On a future day, a repeating job now appears under \"Booked in\" instead of \"Expected (not planned yet)\". It is there whether or not you remembered to tick the last visit, so a missed tick never messes up what is coming. Your currency is now picked from a list in Settings > Business details instead of typed, and days to pay and the name of your tax have quick choices under them."
     }
   ]
 }
